@@ -1,5 +1,6 @@
 # SQL JOIN MODUL 8
-## Studi Kasus Modul 8
+by **Adisty Ningrum Dermawati - 225150600111004**
+
 Terdapat dataset yang dapat digunakan untuk menyelesaikan studi kasus praktikum [Dataset Universitas](https://drive.google.com/drive/folders/1PP6tSH-XIAokt00jeOhxXxTc3rQ26Ra2)
 
 Silakan download dan jalankan, kemudian lakukan perintah soal berikut :
