@@ -142,3 +142,32 @@ select AVG(TOT_CRED) from STUDENT;
 ```
 <img width="534" alt="image" src="https://github.com/adistyningrum/AdistyNingrumDermawati_Praktikum-DBDSQL/assets/147791586/62bff213-8728-4be8-98f5-2552062b7538">
 
+* **Fungsi AVG** adalah untuk menghitung nilai rata-rata (average) dari kolom TOT_CRED di dalam tabel STUDENT. 
+
+```
+select AVG(TOT_CRED) as RATA_RATA, SUM (TOT_CRED) as JUMLAH from STUDENT;
+```
+<img width="584" alt="image" src="https://github.com/adistyningrum/AdistyNingrumDermawati_Praktikum-DBDSQL/assets/147791586/24961f9f-4905-4585-a47c-ed96704a6e14">
+
+* **Fungsi AVG(TOT_CRED)** dihasilkan dengan memberikan rata-rata dari nilai dalam kolom. Hasilnya diberi alias "RATA_RATA". Sementara itu, fungsi **SUM(TOT_CRED)** digunakan untuk menghitung jumlah total dari seluruh nilai dalam kolom TOT_CRED, dan hasilnya diberi alias "JUMLAH". 
+
+# Fungsi Count 
+Gunakan perintah berikut : 
+```
+select COUNT(BUDGET) from DEPARTMENT;
+```
+<img width="596" alt="image" src="https://github.com/adistyningrum/AdistyNingrumDermawati_Praktikum-DBDSQL/assets/147791586/c62818de-371c-4bde-8075-de3675b9fc25">
+
+* **COUNT(BUDGET)** digunakan untuk menghitung jumlah baris di dalam kolom BUDGET dalam tabel DEPARTMENT. 
+
+# Penggunaan fungsi agregasi menggunakan klausa group by dan klausa Having
+Gunakan perintah berikut : 
+```
+select AVG(BUDGET) as RATA2_BUDGET, DEPT_NAME as NAMA_DEPARTMEN from department
+group by DEPT_NAME having AVG(BUDGET)> 2;
+```
+
+<img width="646" alt="image" src="https://github.com/adistyningrum/AdistyNingrumDermawati_Praktikum-DBDSQL/assets/147791586/c8c8434d-7725-48b8-a23e-b52bbc688395">
+
+* Digunakan untuk menghitung tentang rata-rata budget dari setiap departemen dalam tabel DEPARTMENT. Perintah ini melakukan pengelompokan berdasarkan nama departemen menggunakan klausa GROUP BY DEPT_NAME. Untuk setiap kelompok departemen, rata-rata budget dihitung menggunakan fungsi agregasi AVG(BUDGET), yang hasilnya diberi nama alias "RATA2_BUDGET". Selain itu, nama departemen dari setiap kelompok disertakan dalam hasil dengan alias "NAMA_DEPARTMEN". Namun, hanya kelompok departemen yang memiliki rata-rata budget lebih besar dari 2 yang akan dimasukkan ke dalam hasil, dan ini dilakukan dengan klausa HAVING AVG(BUDGET) > 2.
+
